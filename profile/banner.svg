@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title">
+  <title id="title">Temporix Labs — Design. Simulate. Run.</title>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.25" fill="#284654"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#090f16"/>
+      <stop offset=".44" stop-color="#090f16"/>
+      <stop offset="1" stop-color="#052e3b" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="#0c1922"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#fade)"/>
+  <g transform="translate(53 73)scale(2.85)">
+    <rect x="1" y="1" width="38" height="38" rx="10" fill="#50edc2"/>
+    <path d="M7 16h6l3-6h17M21 10v19m6-12h6" stroke="#092025" stroke-width="3.6" stroke-linejoin="round" fill="none"/>
+    <circle cx="21" cy="29" r="3.5" fill="#092025"/>
+  </g>
+  <g font-family="DejaVu Sans,Helvetica,Arial,sans-serif">
+    <text x="192" y="125" font-size="54" letter-spacing="-2.5" fill="#f3f8fc"><tspan font-weight="bold">Temporix</tspan> Labs</text>
+    <text x="195" y="177" fill="#50edc2" font-size="30" letter-spacing="-.6">Design. Simulate. Run.</text>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linejoin="round">
+    <g stroke="#7fb6ff">
+      <path d="M696 90h54V50h80v40h80V50h80v40h80V50h90"/>
+      <circle cx="690" cy="90" r="6"/>
+    </g>
+    <g stroke="#50edc2">
+      <path d="M636 150h74v-40h40v40h120v-40h40v40h120v-40h40v40h90"/>
+      <circle cx="630" cy="150" r="6"/>
+    </g>
+    <g stroke="#c6a5ff">
+      <path d="M736 210h54v-40h120v40h40v-40h120v40h90"/>
+      <circle cx="730" cy="210" r="6"/>
+    </g>
+  </g>
+</svg>
